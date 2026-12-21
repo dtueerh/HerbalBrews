@@ -15,7 +15,7 @@ jobs:
         shell: bash
         run: |
           {
-            if [ -f port.zip ]; then unzip -o port.zip; fi
+            for f in port*.zip; do unzip -o "$f"; done
             bash ./gradlew :fabric:build
           } 2>&1 | tee build.log
       - uses: actions/upload-artifact@v4
