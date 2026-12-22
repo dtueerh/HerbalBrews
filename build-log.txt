@@ -1,0 +1,218 @@
+Archive:  port (1) (1).zip
+  inflating: build.gradle            
+  inflating: fabric/build.gradle     
+  inflating: fabric/src/main/resources/fabric.mod.json  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/platform/PlatformHelper.java  
+  inflating: common/src/main/resources/herbalbrews.accesswidener  
+  inflating: gradle.properties       
+  inflating: gradle/wrapper/gradle-wrapper.properties  
+  inflating: settings.gradle         
+Archive:  port-02.zip
+  inflating: build.gradle            
+  inflating: fabric/build.gradle     
+  inflating: fabric/port.gradle      
+  inflating: fabric/src/main/resources/fabric.mod.json  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/platform/PlatformHelper.java  
+  inflating: common/src/main/resources/herbalbrews.accesswidener  
+  inflating: gradle.properties       
+  inflating: gradle/wrapper/gradle-wrapper.properties  
+  inflating: settings.gradle         
+Archive:  port-03.zip
+  inflating: build.gradle            
+  inflating: fabric/build.gradle     
+  inflating: fabric/port.gradle      
+  inflating: fabric/src/main/resources/fabric.mod.json  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/platform/PlatformHelper.java  
+  inflating: common/src/main/resources/herbalbrews.accesswidener  
+  inflating: gradle.properties       
+  inflating: gradle/wrapper/gradle-wrapper.properties  
+  inflating: settings.gradle         
+Archive:  port-04.zip
+  inflating: build.gradle            
+  inflating: fabric/build.gradle     
+  inflating: fabric/port.gradle      
+  inflating: fabric/src/main/java/net/satisfy/herbalbrews/fabric/core/client/HerbalbrewsClientFabric.java  
+  inflating: fabric/src/main/resources/fabric.mod.json  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/platform/PlatformHelper.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/client/HerbalbrewsClient.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/util/HerbalBrewsTiers.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/recipe/CauldronRecipe.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/recipe/TeaKettleRecipe.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/items/FlaskItem.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/items/JugItem.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/items/HatItem.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/items/DrinkBlockItem.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/blocks/entity/JugBlockEntity.java  
+  inflating: common/src/main/resources/herbalbrews.accesswidener  
+  inflating: gradle.properties       
+  inflating: gradle/wrapper/gradle-wrapper.properties  
+  inflating: settings.gradle         
+Archive:  port-05.zip
+  inflating: build.gradle            
+  inflating: fabric/build.gradle     
+  inflating: fabric/port.gradle      
+  inflating: fabric/src/main/java/net/satisfy/herbalbrews/fabric/core/client/HerbalbrewsClientFabric.java  
+  inflating: fabric/src/main/resources/fabric.mod.json  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/platform/PlatformHelper.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/client/HerbalbrewsClient.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/util/HerbalBrewsTiers.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/recipe/CauldronRecipe.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/recipe/TeaKettleRecipe.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/items/FlaskItem.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/items/JugItem.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/items/HatItem.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/items/DrinkBlockItem.java  
+  inflating: common/src/main/java/net/satisfy/herbalbrews/core/blocks/entity/JugBlockEntity.java  
+   creating: common/src/main/resources/assets/herbalbrews/items/
+  inflating: common/src/main/resources/assets/herbalbrews/items/yerba_mate_tea.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/mixed_tea_leaf_block.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/dried_green_tea.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/rooibos_tea.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/oolong_tea.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/milk_coffee_block.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/wild_yerba_mate_plant.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/green_tea_leaf_block.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/green_tea.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/green_tea_leaf.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/milk_coffee.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/coffee_beans.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/oolong_tea_leaf_block.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/wild_coffee_plant.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/hibiscus_tea_block.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/lavender.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/copper_tea_kettle.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/hibiscus.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/dried_oolong_tea.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/tea_blossom.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/witch_hat.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/jug.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/wild_rooibos_plant.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/dried_green_tea_leaf_block.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/lavender_blossom.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/top_hat.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/stove.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/flask.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/herbalbrews_banner.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/coffee.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/rooibos_leaf.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/tea_kettle.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/yerba_mate_leaf.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/cauldron.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/lavender_tea.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/black_tea.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/dried_black_tea.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/tea_leaf_crate.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/black_tea_leaf_block.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/herbal_infusion.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/dried_out_green_tea_leaf_block.json  
+  inflating: common/src/main/resources/assets/herbalbrews/items/hibiscus_tea.json  
+  inflating: common/src/main/resources/assets/herbalbrews/models/item/flask.json  
+  inflating: common/src/main/resources/assets/herbalbrews/lang/it_it.json  
+  inflating: common/src/main/resources/assets/herbalbrews/lang/ko_kr.json  
+  inflating: common/src/main/resources/assets/herbalbrews/lang/uk_ua.json  
+  inflating: common/src/main/resources/assets/herbalbrews/lang/en_us.json  
+  inflating: common/src/main/resources/assets/herbalbrews/lang/zh_cn.json  
+  inflating: common/src/main/resources/assets/herbalbrews/lang/pl_pl.json  
+  inflating: common/src/main/resources/assets/herbalbrews/lang/ru_ru.json  
+  inflating: common/src/main/resources/assets/herbalbrews/lang/fr_fr.json  
+  inflating: common/src/main/resources/assets/herbalbrews/lang/de_de.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/tea_leafs_from_crate.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/mixed_tea_leaf_block.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/red_dye_from_hibiscus.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/black_dye_from_dried_black_tea.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/green_tea_leaf_block.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/green_dye_from_leaf_smoking.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/brown_dye_from_coffee_beans.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/copper_tea_kettle.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/purple_dye_from_lavender.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/witch_hat.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/green_dye_from_dried_black_tea.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/jug.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/cauldron_brewing/dummy_recipe.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/coffee_beans_from_plant.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/dried_green_tea_leaf_block.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/top_hat.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/stove.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/yerba_mate_leaf_from_plant.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/tea_kettle.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/cauldron.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/banner_from_smithing_table.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/rooibos_leaf_from_plant.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/tea_leaf_crate.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/herbal_infusion.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/kettle_brewing/yerba_mate_tea.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/kettle_brewing/rooibos_tea.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/kettle_brewing/oolong_tea.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/kettle_brewing/green_tea.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/kettle_brewing/milk_coffee.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/kettle_brewing/coffee.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/kettle_brewing/lavender_tea.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/kettle_brewing/black_tea.json  
+  inflating: common/src/main/resources/data/herbalbrews/recipe/kettle_brewing/hibiscus_tea.json  
+  inflating: common/src/main/resources/data/herbalbrews/advancement/main/all_effects.json  
+  inflating: common/src/main/resources/herbalbrews.accesswidener  
+  inflating: gradle.properties       
+  inflating: gradle/wrapper/gradle-wrapper.properties  
+  inflating: settings.gradle         
+Downloading https://services.gradle.org/distributions/gradle-9.2.1-bin.zip
+............10%.............20%.............30%.............40%.............50%.............60%.............70%.............80%.............90%.............100%
+
+Welcome to Gradle 9.2.1!
+
+Here are the highlights of this release:
+ - Windows ARM support
+ - Improved publishing APIs
+ - Better guidance for dependency verification failures
+
+For more details see https://docs.gradle.org/9.2.1/release-notes.html
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+> Configure project :fabric
+Fabric Loom: 1.14.10
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Using of the official minecraft mappings is at your own risk!
+Please make sure to read and understand the following license:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# (c) 2020 Microsoft Corporation. These mappings are provided "as-is" and you bear the risk of using them. You may copy and use the mappings for development purposes, but you may not redistribute the mappings complete and unmodified. Microsoft makes no warranties, express or implied, with respect to the mappings provided here.  Use and modification of this document or the source code (in any form) of Minecraft: Java Edition is governed by the Minecraft End User License Agreement available at https://account.mojang.com/documents/minecraft_eula.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Cannot remap modifiers because it does not exists in any of the targets [] or their parents.
+
+> Task :fabric:compileJava
+/home/runner/work/HerbalBrews/HerbalBrews/fabric/src/main/java/net/satisfy/herbalbrews/fabric/core/config/ModMenu.java:13: warning: [removal] <T>getConfigScreen(Class<T>,Screen) in AutoConfig has been deprecated and marked for removal
+        return parent -> AutoConfig.getConfigScreen(HerbalBrewsFabricConfig.class, parent).get();
+                                   ^
+  where T is a type-variable:
+    T extends ConfigData declared in method <T>getConfigScreen(Class<T>,Screen)
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+1 warning
+
+> Task :fabric:processResources
+> Task :fabric:classes
+> Task :fabric:jar
+> Task :fabric:processIncludeJars
+> Task :fabric:compileTestJava NO-SOURCE
+> Task :fabric:processTestResources NO-SOURCE
+> Task :fabric:testClasses UP-TO-DATE
+> Task :fabric:test NO-SOURCE
+> Task :fabric:validateAccessWidener
+> Task :fabric:check
+> Task :fabric:remapJar
+> Task :fabric:remapSourcesJar SKIPPED
+> Task :fabric:assemble
+> Task :fabric:build
+
+[Incubating] Problems report is available at: file:///home/runner/work/HerbalBrews/HerbalBrews/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1m 6s
+6 actionable tasks: 6 executed
